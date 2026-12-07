@@ -1098,6 +1098,13 @@
     "Architecture": "ARM64",
     "Users": "362"
   },
+  "Passkey Fixer": {
+    "Version": "0.28.0",
+    "Description": "Use passkeys in Chromium and Firefox without a phone or a hardware security key",
+    "URL": "https://github.com/pando85/passless",
+    "Architecture": "ARM64",
+    "Users": "0"
+  },
   "PeaZip": {
     "Version": "",
     "Description": "PeaZip is free file archiver utility, based on Open Source technologies of 7-Zip, p7zip, Brotli, FreeArc, PAQ, Zstandard, and PEA projects.",
