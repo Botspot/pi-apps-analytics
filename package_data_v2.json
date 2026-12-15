@@ -1632,7 +1632,7 @@
   },
   "WACUP (new WinAmp)": {
     "Version": "WACUP_Preview_v1_99_59_25734",
-    "Description": "Cross-platform audio player - emulated Windows app",
+    "Description": "The classic Winamp music player, revived and modernized - runs in Wine",
     "URL": "https://getwacup.com/",
     "Architecture": "ARM32/ARM64",
     "Users": "2928"
