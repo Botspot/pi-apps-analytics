@@ -1631,7 +1631,7 @@
     "Users": "15687"
   },
   "WACUP (new WinAmp)": {
-    "Version": "",
+    "Version": "WACUP_Preview_v1_99_59_25734",
     "Description": "Cross-platform audio player - emulated Windows app",
     "URL": "https://getwacup.com/",
     "Architecture": "ARM32/ARM64",
