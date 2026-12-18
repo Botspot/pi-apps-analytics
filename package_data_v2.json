@@ -581,7 +581,7 @@
     "Users": "17685"
   },
   "Geekbench 7": {
-    "Version": "7.1.2",
+    "Version": "7.1.1",
     "Description": "Geekbench 7 is a cross-platform benchmark that measures your system's performance with the press of a button. ",
     "URL": "https://www.geekbench.com/",
     "Architecture": "ARM64",
@@ -595,7 +595,7 @@
     "Users": "21666"
   },
   "Github-CLI": {
-    "Version": "2.108.0",
+    "Version": "2.107.0",
     "Description": "gh is GitHub on the command line.",
     "URL": "https://cli.github.com/",
     "Architecture": "ARM32/ARM64",
@@ -798,7 +798,7 @@
     "Users": "8510"
   },
   "LibreWolf": {
-    "Version": "162.0.1-1",
+    "Version": "162.0-1",
     "Description": "A custom version of Firefox, focused on privacy, security and freedom.",
     "URL": "https://librewolf.net/",
     "Architecture": "ARM64",
@@ -1309,7 +1309,7 @@
     "Users": "70571"
   },
   "Shattered Pixel Dungeon": {
-    "Version": "4.0.4",
+    "Version": "4.0.3",
     "Description": "Shattered Pixel Dungeon is a Roguelike Dungeon Crawler RPG with pixel art graphics.",
     "URL": "https://shatteredpixel.com/",
     "Architecture": "ARM32/ARM64",
@@ -1764,7 +1764,7 @@
     "Users": "6787"
   },
   "Zed": {
-    "Version": "1.33.0",
+    "Version": "1.32.0",
     "Description": "Your last next editor",
     "URL": "https://zed.dev/",
     "Architecture": "ARM64",
